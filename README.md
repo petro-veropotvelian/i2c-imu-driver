@@ -57,6 +57,12 @@ cmake --build build
 
 ## License
 
-MIT — see [LICENSE](LICENSE). `sim/libi2csim.so` is the course-provided
+MIT - see [LICENSE](LICENSE). `sim/libi2csim.so` is the course-provided
 simulator library, included so the driver can be exercised without real
 hardware; it is not my own work.
+
+## Note on commit history
+
+This repository was migrated from a private repository. The commit dates
+approximate the period of the actual work on the project (June-September 2026,
+as part of the "C++ for Military Tech" course) and are not exact timestamps.
